@@ -1,9 +1,8 @@
 # QingCloud / QingEdge Wordmark
 
-- `QingCloud-wordmark-blue.svg`：QingCloud 青萍蓝字标。
-- `QingEdge-wordmark-blue.svg`：QingEdge 青萍蓝字标。
-- 同名 `-preview.png`：白底审阅图；正式 SVG 为透明背景。
+两个产品字标均使用青萍蓝 `#073B53`，透明背景，所有字母均为矢量轮廓。
 
-两个字标共用 Qingping 正式 Logo 中已确认的 “Qing” 矢量轮廓与直线锐角 Q 尾巴。Cloud 和 Edge 使用 Nunito Sans 700 的矢量轮廓，按原字标的字高和基线调整；文件不依赖安装字体。色值为青萍蓝 `#073B53`。
+两款字标保留 Qingping 原标的 Qing。Edge 的 g 直接沿用原标字形，Cloud 的 u 和两款字标的 d 分别由原标 n、p 的轮廓旋转并对齐得到。C、l、o、E、e 按相同的圆弧、笔画粗细和字面比例单独绘制。
 
-后缀字形所用 Nunito Sans 的 OFL 许可见 `NunitoSans-OFL.txt`。
+- `QingCloud-wordmark-blue.svg`
+- `QingEdge-wordmark-blue.svg`
