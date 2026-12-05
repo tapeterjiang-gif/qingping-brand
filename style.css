@@ -41,10 +41,10 @@
 .horizontal img{width:240px}
 .horizontal .lockup-tagline{font-size:24px}
 .dark-stage{min-height:310px;background:#073b53;color:#fff}
-.brand-lockup.extended{width:400px;max-width:100%}
-.extended img{width:100%;margin-bottom:40px}
-.extended .zh{font-size:30px;line-height:1.5}
-.extended .en{font-size:20px;line-height:1.5;margin-top:12px}
+.brand-lockup.bilingual{width:400px;max-width:100%}
+.bilingual img{width:100%;margin-bottom:40px}
+.bilingual .zh{font-size:30px;line-height:1.5}
+.bilingual .en{font-size:20px;line-height:1.5;margin-top:12px}
 .lockup-example figcaption{padding-top:16px}
 .lockup-example figcaption h3{margin:0 0 5px;font-size:16px;font-weight:500}
 .lockup-example figcaption p{margin:0 0 6px;font-size:14px;color:var(--muted)}
@@ -60,10 +60,10 @@
 .brand-lockup.horizontal{gap:22.4px}
 .horizontal img{width:140px}
 .horizontal .lockup-tagline{font-size:14px}
-.brand-lockup.extended{width:280px}
-.extended img{margin-bottom:28px}
-.extended .zh{font-size:21px}
-.extended .en{font-size:14px;margin-top:8px}
+.brand-lockup.bilingual{width:280px}
+.bilingual img{margin-bottom:28px}
+.bilingual .zh{font-size:21px}
+.bilingual .en{font-size:14px;margin-top:8px}
 }
 
 @font-face{font-family:Inter;src:url("assets/fonts/InterVariable.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}

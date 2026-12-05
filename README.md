@@ -6,11 +6,9 @@
 
 ## Slogan
 
-主 Slogan：**看见环境。** / **See your environment.**
+**看见环境。** / **See your environment.**
 
-展开文案：**看见环境，让舒适有据可依。** / **See your environment. Know your comfort.**
-
-保持以上文字、大小写与标点；按场景分层使用。[下载文案](assets/qingping-slogan.txt)。
+按受众选择语言，保持以上文字、大小写与标点。[下载文案](assets/qingping-slogan.txt)。
 
 ## 品牌色
 
