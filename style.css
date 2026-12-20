@@ -125,3 +125,10 @@ body{font-family:Inter,"Qingping Brand Preview Sans","Source Han Sans SC",sans-s
 .about-copy h3 { margin: 1.6rem 0 .45rem; }
 #about-zh:checked ~ #about-copy-zh, #about-en:checked ~ #about-copy-en { display: block; }
 @media print { .about-language label { display: none; } .about-copy { display: block; } }
+
+.launch-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.launch-grid img { display: block; width: 100%; height: auto; }
+.launch-grid article { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .launch-grid { grid-template-columns: 1fr; }
+}

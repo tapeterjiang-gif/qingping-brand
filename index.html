@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qingping Brand · 青萍品牌规范</title><meta name="description" content="青萍品牌素材与使用说明：Slogan、品牌色、Logo、字标与应用图标。"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/icons/web/favicon.svg?v=favicon-rounded-20261029"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#1FB6AE"><link rel="stylesheet" href="style.css?v=badge-20261207"></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qingping Brand · 青萍品牌规范</title><meta name="description" content="青萍品牌素材与使用说明：Slogan、品牌色、Logo、字标、应用图标与启动画面。"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/icons/web/favicon.svg?v=favicon-rounded-20261029"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#1FB6AE"><link rel="stylesheet" href="style.css?v=launch-screen"></head>
 <body><main>
-<header><h1>Qingping Brand</h1><p>青萍品牌规范与素材</p><nav aria-label="页面目录"><a href="#slogan">品牌表达</a><a href="#typography">视觉规范</a><a href="#web-icons">图标素材</a><a href="#about">关于我们</a><a href="#company">公司信息</a><a href="assets/qingping-brand-assets.zip?v=q-launcher" download>下载全部素材</a></nav></header>
+<header><h1>Qingping Brand</h1><p>青萍品牌规范与素材</p><nav aria-label="页面目录"><a href="#slogan">品牌表达</a><a href="#typography">视觉规范</a><a href="#web-icons">图标素材</a><a href="#launch-screen">启动画面</a><a href="#about">关于我们</a><a href="#company">公司信息</a><a href="assets/qingping-brand-assets.zip?v=launch-screen" download>下载全部素材</a></nav></header>
 <section id="slogan"><h2>Slogan · 品牌主张</h2><div class="slogan-group"><div class="slogan-row"><span class="slogan-language">中文</span><p>看见环境。</p></div><div class="slogan-row"><span class="slogan-language">English</span><p lang="en">See your environment.</p></div><p class="caption">用于与 Logo 并置的品牌表达。</p></div><p class="note">中英文按使用场景选择，保持以上文字、大小写与标点。</p></section>
 <section id="lockups" aria-labelledby="lockups-title">
 <h2 id="lockups-title">Logo 与 Slogan 组合</h2>
@@ -80,6 +80,26 @@
 <section id="ios-icons"><h2>iOS / iPadOS App 图标</h2><p>使用品牌 Q 与青蓝渐变，提供 Xcode 可直接使用的 AppIcon 素材。桌面应用名称建议显示为 Qingping。</p><img class="android-preview" src="assets/icons/ios/preview.png?v=q-launcher" width="1080" height="540" loading="lazy" alt="品牌 Q 的 iOS 主屏幕、iPhone 和 iPad 图标预览"><p class="caption">圆角为显示示意；正式 PNG 保留不透明方形画布，由系统处理圆角。</p><ul><li>Xcode AppIcon.appiconset，包含 Contents.json 与 iPhone、iPad 所需尺寸。</li><li>1024 × 1024 px RGB PNG，无 Alpha 通道。</li><li>SVG 矢量源文件与接入说明。</li></ul><p class="icon-downloads"><a download href="assets/icons/ios/Qingping-iOS-Icons.zip?v=q-launcher">下载 iOS 图标素材包 ↓</a><a download href="assets/icons/ios/README.md?v=q-launcher">下载接入说明 ↓</a></p><details><summary>接入 Xcode</summary><p>将包内的 <code>AppIcon.appiconset</code> 加入工程的 <code>Assets.xcassets</code>，在 Target 的 App Icons 中选择 <code>AppIcon</code>。已有同名资源时先备份或改名。</p><p>素材已通过 Xcode 的 iPhone / iPad 资源编译。本包为标准平面图标，未另设深色、着色或 Liquid Glass 分层版本。</p></details></section>
 <section id="android-icons"><h2>Android 原生 App 图标</h2><p>使用品牌 Q 与青蓝渐变，提供 Android 原生 App 可直接接入的图标素材。桌面应用名称建议显示为 Qingping。</p><img class="android-preview" src="assets/icons/android/preview.png?v=q-launcher" width="1140" height="580" loading="lazy" alt="品牌 Q 的 Android 圆形、圆角方形和单色主题图标预览"><p class="caption">预览中的外轮廓由系统裁切；主题图标颜色随系统主题变化。</p><ul><li>自适应图标：108 × 108 dp 矢量前景与渐变背景。</li><li>单色主题层：适配 Android 13 及以上系统的主题图标。</li><li>兼容 PNG：48、72、96、144、192 px，含圆形版本。</li><li>Google Play 图标：512 × 512 px PNG。</li></ul><p class="icon-downloads"><a href="assets/icons/android/Qingping-Android-Icons.zip?v=q-launcher" download>下载 Android 图标素材包 ↓</a><a href="assets/icons/android/README.md?v=q-launcher" download>下载接入说明 ↓</a></p><details><summary>接入 Android 项目</summary><p>将素材包中的 <code>res/</code> 合并到 App 模块的 <code>src/main/res/</code>，并在现有 <code>AndroidManifest.xml</code> 的 <code>&lt;application&gt;</code> 上设置：</p><pre><code>android:icon="@mipmap/ic_launcher"
 android:roundIcon="@mipmap/ic_launcher_round"</code></pre><p>包内含矢量源文件、各尺寸图标及说明；Android 资源已通过编译检查。若工程已有同名资源，先备份或调整资源名称。</p></details></section>
+<section id="launch-screen">
+<h2>启动画面 · Launch Screen</h2>
+<p>各语言版本统一使用 Qingping 字标和英文标语 <span lang="en">See your environment.</span>，随系统切换浅色和深色模式。首页就绪后立即进入。</p>
+<div class="launch-grid">
+<article>
+<h3>iOS / iPadOS</h3>
+<img src="assets/launch/iOS.png" width="942" height="966" loading="lazy" alt="iOS 浅色与深色启动画面，字标和标语位于屏幕中心偏上，底部为青色曲线">
+<p class="caption">字标与标语组合宽 180 pt，中心位于屏幕高度的 46% 处。底部曲线延伸至屏幕边缘。</p>
+<p class="icon-downloads"><a href="assets/launch/Qingping-iOS-Launch.zip" download>下载 iOS 启动画面素材包 ↓</a></p>
+<details><summary>接入 Xcode</summary><p>将 <code>QingpingLaunch.storyboard</code> 和 <code>QingpingLaunch.xcassets</code> 加入 App 的 Target，将 Launch Screen File 设为 <code>QingpingLaunch</code>。</p></details>
+</article>
+<article>
+<h3>Android</h3>
+<img src="assets/launch/Android.png" width="942" height="966" loading="lazy" alt="Android 浅色与深色启动画面，字标与标语在纯色背景上居中">
+<p class="caption">字标与标语组合居中置于直径 192 dp 的安全区内，使用纯色背景。预览为系统启动效果示意。</p>
+<p class="icon-downloads"><a href="assets/launch/Qingping-Android-Launch.zip" download>下载 Android 启动画面素材包 ↓</a></p>
+<details><summary>接入 Android 项目</summary><p>将 <code>res/</code> 合并至应用资源目录。按包内说明设置启动主题与首页主题。Android 12 及以上使用系统启动画面，较早版本使用窗口背景。</p></details>
+</article>
+</div>
+</section>
 <section id="usage"><h2>使用说明</h2><p class="caption">以下为使用建议，供品牌规范审阅。</p><ul><li>等比缩放，不拉伸、旋转或重新排字。</li><li>渐变背景版 Logo 保留完整画面；透明底白色字标置于对比充分的深色背景上。</li><li>保留素材原色，不添加滤镜、阴影或描边。</li><li>小尺寸场景优先使用 Q Logo，并检查实际显示效果。</li></ul><p class="note">品牌包建议完整字标显示宽度不低于 120 px；安全留白及正式最小使用尺寸待确认；印刷色彩按首节参考值打样核准。</p></section>
 <section id="about" aria-labelledby="about-title">
 <h2 id="about-title">关于我们 · <span lang="en">About Us</span></h2>
@@ -133,5 +153,5 @@ android:roundIcon="@mipmap/ic_launcher_round"</code></pre><p>包内含矢量源�
 </dl></div>
 </div>
 </section>
-<footer><span>Qingping Brand</span><a download href="assets/qingping-brand-assets.zip?v=q-launcher">下载全部素材 ↓</a></footer>
+<footer><span>Qingping Brand</span><a download href="assets/qingping-brand-assets.zip?v=launch-screen">下载全部素材 ↓</a></footer>
 </main><div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script></body></html>
