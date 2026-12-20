@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Qingping Brand · 青萍品牌规范</title><meta name="description" content="青萍品牌素材与使用说明：Slogan、品牌色、Logo、字标、应用图标与启动画面。"><link rel="icon" type="image/svg+xml" sizes="any" href="assets/icons/web/favicon.svg?v=favicon-rounded-20261029"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#1FB6AE"><link rel="stylesheet" href="style.css?v=launch-screen"></head>
 <body><main>
-<header><h1>Qingping Brand</h1><p>青萍品牌规范与素材</p><nav aria-label="页面目录"><a href="#slogan">品牌表达</a><a href="#typography">视觉规范</a><a href="#web-icons">图标素材</a><a href="#launch-screen">启动画面</a><a href="#about">关于我们</a><a href="#company">公司信息</a><a href="assets/qingping-brand-assets.zip?v=launch-screen" download>下载全部素材</a></nav></header>
+<header><h1>Qingping Brand</h1><p>青萍品牌规范与素材</p><nav aria-label="页面目录"><a href="#slogan">品牌表达</a><a href="#typography">视觉规范</a><a href="#web-icons">图标素材</a><a href="#launch-screen">启动画面</a><a href="#about">关于我们</a><a href="#company">公司信息</a><a href="assets/qingping-brand-assets.zip?v=first-frame" download>下载全部素材</a></nav></header>
 <section id="slogan"><h2>Slogan · 品牌主张</h2><div class="slogan-group"><div class="slogan-row"><span class="slogan-language">中文</span><p>看见环境。</p></div><div class="slogan-row"><span class="slogan-language">English</span><p lang="en">See your environment.</p></div><p class="caption">用于与 Logo 并置的品牌表达。</p></div><p class="note">中英文按使用场景选择，保持以上文字、大小写与标点。</p></section>
 <section id="lockups" aria-labelledby="lockups-title">
 <h2 id="lockups-title">Logo 与 Slogan 组合</h2>
@@ -93,10 +93,10 @@ android:roundIcon="@mipmap/ic_launcher_round"</code></pre><p>包内含矢量源�
 </article>
 <article>
 <h3>Android</h3>
-<img src="assets/launch/Android.png" width="942" height="966" loading="lazy" alt="Android 浅色与深色启动画面，字标与标语在纯色背景上居中">
-<p class="caption">字标与标语组合居中置于直径 192 dp 的安全区内，使用纯色背景。预览为系统启动效果示意。</p>
-<p class="icon-downloads"><a href="assets/launch/Qingping-Android-Launch.zip" download>下载 Android 启动画面素材包 ↓</a></p>
-<details><summary>接入 Android 项目</summary><p>将 <code>res/</code> 合并至应用资源目录。按包内说明设置启动主题与首页主题。Android 12 及以上使用系统启动画面，较早版本使用窗口背景。</p></details>
+<img src="assets/launch/Android.png?v=first-frame" width="942" height="966" loading="lazy" alt="Android 浅色与深色首帧，字标与标语居中，底部曲线铺满屏幕宽度">
+<p class="caption">系统启动时，字标与标语居中显示在纯色背景上。若首页仍在准备，App 首帧在底部加入全宽曲线（如图）。首页已就绪时直接进入。</p>
+<p class="icon-downloads"><a href="assets/launch/Qingping-Android-Launch.zip?v=first-frame" download>下载 Android 启动画面素材包 ↓</a></p>
+<details><summary>接入 Android 项目</summary><p>将 <code>res/</code> 合并至应用资源目录，按包内说明设置启动主题。用 <code>QingpingFirstFrame.java</code> 在首页准备期间显示曲线，首页可用时立即调用 <code>dismiss()</code>。</p></details>
 </article>
 </div>
 </section>
@@ -153,5 +153,5 @@ android:roundIcon="@mipmap/ic_launcher_round"</code></pre><p>包内含矢量源�
 </dl></div>
 </div>
 </section>
-<footer><span>Qingping Brand</span><a download href="assets/qingping-brand-assets.zip?v=launch-screen">下载全部素材 ↓</a></footer>
+<footer><span>Qingping Brand</span><a download href="assets/qingping-brand-assets.zip?v=first-frame">下载全部素材 ↓</a></footer>
 </main><div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script></body></html>
