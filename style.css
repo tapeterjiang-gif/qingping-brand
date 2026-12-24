@@ -143,3 +143,7 @@ body{font-family:Inter,"Qingping Brand Preview Sans","Source Han Sans SC",sans-s
   .logo-choice th[scope="row"] { width: 6.5em; }
   .logo-examples { gap: 12px; }
 }
+
+#covers { margin: 32px 0; }
+#covers h4 { margin: 24px 0 10px; }
+.cover-art { display: block; width: 100%; height: auto; }
