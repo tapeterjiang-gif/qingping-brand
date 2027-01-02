@@ -153,3 +153,6 @@ body{font-family:Inter,"Qingping Brand Preview Sans","Source Han Sans SC",sans-s
 @media (max-width: 640px) {
   #bilingual-wordmark .tight-wordmark-preview { min-height: 116px; padding: 16px; }
 }
+
+#bilingual-wordmark .layout-title { font-size: 18px; margin: 32px 0 8px; }
+#bilingual-wordmark .stacked-gallery img { max-width: 340px; }
